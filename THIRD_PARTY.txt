@@ -1,0 +1,13 @@
+もふもふ しま ぼくじょう　ライセンス表記
+==========================================
+
+このゲームは、次のものを使っています。
+
+■ Zen Maru Gothic（フォント）
+  Copyright 2021 The Zen Maru Gothic Project Authors
+  https://github.com/googlefonts/zen-marugothic
+  ライセンス：SIL Open Font License, Version 1.1（全文は OFL.txt）
+  ※ ゲームで使う文字だけに減らして（サブセット化して）、index.html に埋め込んでいます。
+
+そのほかの絵・音・プログラムは、このゲームのために作ったオリジナルです。
+（絵は canvas でドットを描き、音は Web Audio でその場で鳴らしています）
